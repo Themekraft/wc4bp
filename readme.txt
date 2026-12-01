@@ -2,7 +2,7 @@
 Contributors: themekraft, svenl77, gfirem, garrett-eclipse, shabushabu, kishores, vmarin, camiloluna
 Tags: buddypress, buddyboss, woocommerce, woocommerce my account, profile
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 3.6.6
 License: GPLv2 or later
