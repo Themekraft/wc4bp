@@ -25,6 +25,10 @@ class wc4bp_admin extends wc4bp_base {
 			if ( ! empty( $this->wc4bp_options ) && is_string( $this->wc4bp_options ) ) {
 				$this->wc4bp_options = json_decode( $this->wc4bp_options, true );
 			}
+			// The option does not exist until the settings are saved once.
+			if ( ! is_array( $this->wc4bp_options ) ) {
+				$this->wc4bp_options = array();
+			}
 			add_action( 'admin_menu', array( $this, 'wc4bp_admin_menu' ) );
 			add_action( 'admin_init', array( $this, 'wc4bp_register_admin_settings' ) );
 			WC4BP_Loader::getFreemius()->add_filter( 'show_admin_notice',  array( $this, 'wc4bp_disable_fs_admin_notices' ), 10, 2 );
